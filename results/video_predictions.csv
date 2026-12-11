@@ -1,0 +1,11 @@
+video,truth,predicted,mean_fake,frames_with_faces,frames_sampled
+FVFA_20805.mp4,Fake,Fake,0.684,16,16
+FVFA_20806.mp4,Fake,Inconclusive,0.543,16,16
+FVFA_21632.mp4,Fake,Real,0.113,16,16
+FVFA_9508.mp4,Fake,Inconclusive,0.525,16,16
+FVRA_15164.mp4,Fake,Real,0.252,16,16
+FVRA_15165.mp4,Fake,Inconclusive,0.548,16,16
+FVRA_7.mp4,Fake,Inconclusive,0.453,16,16
+FVRA_8.mp4,Fake,Inconclusive,0.577,16,16
+real_videos_13.mp4,Real,Inconclusive,0.435,16,16
+real_videos_29.mp4,Real,Real,0.112,16,16

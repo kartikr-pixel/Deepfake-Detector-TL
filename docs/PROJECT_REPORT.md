@@ -127,5 +127,4 @@ Check each dataset and model card for its own terms.
 ## Credits
 
 Original repository: https://github.com/priyanshi-717/Deepfake-Detector-TL
-See [docs/PROJECT_REPORT.md](docs/PROJECT_REPORT.md) for setup instructions, results and limitations.
 Live demo: https://deepfake-detector-tl-slydceqml5w8ijzbuycgrk.streamlit.app/

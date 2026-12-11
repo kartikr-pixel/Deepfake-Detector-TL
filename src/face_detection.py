@@ -13,14 +13,24 @@ def load_image(path):
     if image is None:
         raise ValueError(f"Could not read image: {path}")
     return image
+_detector = None
 
+
+def _get_detector(width, height, score_threshold):
+    """Create the YuNet detector on first use, then reuse it for every call."""
+    global _detector
+    if _detector is None:
+        _detector = cv2.FaceDetectorYN.create(
+            str(MODEL_PATH), "", (width, height), score_threshold
+        )
+    _detector.setInputSize((width, height))
+    _detector.setScoreThreshold(score_threshold)
+    return _detector
 
 def detect_faces(image, score_threshold=0.7):
     """Return a list of (x, y, w, h, score) for each face found in the image."""
     height, width = image.shape[:2]
-    detector = cv2.FaceDetectorYN.create(
-        str(MODEL_PATH), "", (width, height), score_threshold
-    )
+    detector = _get_detector(width, height, score_threshold)
     _, faces = detector.detect(image)
 
     if faces is None:

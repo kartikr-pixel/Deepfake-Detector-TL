@@ -42,3 +42,7 @@ tests/*.png
 tests/*.mp4
 tests/*.mov
 tests/*.avi
+# Downloaded evaluation datasets
+data/
+# Generated images from evaluation
+results/*.jpg
